@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <base href="/">
+    <link rel="stylesheet" href="/static/css/styles.css" />
+</head>
+<body class="bg-gray-100 font-sans leading-normal tracking-normal">
+    {% include 'partials/_header.html' %}
+    <div class="container mx-auto px-4 mt-8 min-h-screen">
+        <div class="text-center py-10">
+            <h1 class="text-4xl font-bold mb-4">Live Video Capture</h1>
+            <video id="video" width="100%" height="auto" autoplay></video>
+            <div class="mt-4">
+                <button id="startCapture" class="bg-green-500 hover:bg-green-700 text-white font-bold py-2 px-4 rounded">
+                    Start Capture
+                </button>
+                <button id="stopCapture" class="bg-red-500 hover:bg-red-700 text-white font-bold py-2 px-4 rounded">
+                    Stop Capture
+                </button>
+            </div>
+        </div>
+    </div>
+    <script src="/static/js/video_capture.js"></script>
+</body>
+</html>
